@@ -1,2 +1,0 @@
-# fitdesk-ai
-fitdesk-ai
